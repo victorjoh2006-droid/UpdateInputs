@@ -1,1 +1,63 @@
-{"m_LocatorId":"AddressablesMainContentCatalog","m_BuildResultHash":"2470f780e82fb5b7fdc2c161bacf8261","m_InstanceProviderData":{"m_Id":"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider","m_ObjectType":{"m_AssemblyName":"Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"},"m_Data":""},"m_SceneProviderData":{"m_Id":"UnityEngine.ResourceManagement.ResourceProviders.SceneProvider","m_ObjectType":{"m_AssemblyName":"Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.ResourceManagement.ResourceProviders.SceneProvider"},"m_Data":""},"m_ResourceProviderData":[{"m_Id":"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider","m_ObjectType":{"m_AssemblyName":"Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider"},"m_Data":""},{"m_Id":"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider","m_ObjectType":{"m_AssemblyName":"Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"},"m_Data":""},{"m_Id":"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider","m_ObjectType":{"m_AssemblyName":"Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"},"m_Data":""}],"m_ProviderIds":["UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider","UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider"],"m_InternalIds":["Assets/Game Inputs.prefab","https://raw.githubusercontent.com/victorjoh2006-droid/FinalSuvivalGameUI/main/ServerData/Android/5bf8a76d50e26ecd204f1e335768478a_monoscripts_3237911c227b290b94daaa4b03154d56.bundle","https://raw.githubusercontent.com/victorjoh2006-droid/FinalSuvivalGameUI/main/ServerData/Android/5bf8a76d50e26ecd204f1e335768478a_unitybuiltinassets_c178900511c7171a1b7bd33a1bd95b0a.bundle","https://raw.githubusercontent.com/victorjoh2006-droid/FinalSuvivalGameUI/main/ServerData/Android/remoteui_assets_all_af477dd02bbf5c40f9228140269eb4f4.bundle"],"m_KeyDataString":"BgAAAAALAAAAR2FtZUlucHV0VUkAIAAAADIwYjM1MDdjZjcwZjQ3MDRkOGM1ZGE0YTk3YjJkZjM4AFQAAAA1YmY4YTc2ZDUwZTI2ZWNkMjA0ZjFlMzM1NzY4NDc4YV9tb25vc2NyaXB0c18zMjM3OTExYzIyN2IyOTBiOTRkYWFhNGIwMzE1NGQ1Ni5idW5kbGUAWwAAADViZjhhNzZkNTBlMjZlY2QyMDRmMWUzMzU3Njg0NzhhX3VuaXR5YnVpbHRpbmFzc2V0c19jMTc4OTAwNTExYzcxNzFhMWI3YmQzM2ExYmQ5NWIwYS5idW5kbGUAOwAAAHJlbW90ZXVpX2Fzc2V0c19hbGxfYWY0NzdkZDAyYmJmNWM0MGY5MjI4MTQwMjY5ZWI0ZjQuYnVuZGxlAAkAAAAtNTcwMzY5NTA=","m_BucketDataString":"BgAAAAQAAAABAAAAAAAAABQAAAABAAAAAAAAADkAAAABAAAAAQAAAJIAAAABAAAAAgAAAPIAAAABAAAAAwAAADIBAAADAAAAAwAAAAIAAAABAAAA","m_EntryDataString":"BAAAAAAAAAAAAAAABQAAAKPGbmb/////AAAAAAAAAAABAAAAAQAAAP////8RAAAAAAAAAAIAAAABAAAAAgAAAAEAAAD/////EQAAAF8DAAADAAAAAQAAAAMAAAABAAAA/////xEAAADMBgAABAAAAAEAAAA=","m_ExtraDataString":"B0xVbml0eS5SZXNvdXJjZU1hbmFnZXIsIFZlcnNpb249MC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsSlVuaXR5RW5naW5lLlJlc291cmNlTWFuYWdlbWVudC5SZXNvdXJjZVByb3ZpZGVycy5Bc3NldEJ1bmRsZVJlcXVlc3RPcHRpb25zwgIAAHsAIgBtAF8ASABhAHMAaAAiADoAIgAzADIAMwA3ADkAMQAxAGMAMgAyADcAYgAyADkAMABiADkANABkAGEAYQBhADQAYgAwADMAMQA1ADQAZAA1ADYAIgAsACIAbQBfAEMAcgBjACIAOgAyADIANQA1ADkAOQA5ADgAOAA3ACwAIgBtAF8AVABpAG0AZQBvAHUAdAAiADoAMAAsACIAbQBfAEMAaAB1AG4AawBlAGQAVAByAGEAbgBzAGYAZQByACIAOgBmAGEAbABzAGUALAAiAG0AXwBSAGUAZABpAHIAZQBjAHQATABpAG0AaQB0ACIAOgAtADEALAAiAG0AXwBSAGUAdAByAHkAQwBvAHUAbgB0ACIAOgAwACwAIgBtAF8AQgB1AG4AZABsAGUATgBhAG0AZQAiADoAIgA1AGIAZgA4AGEANwA2AGQANQAwAGUAMgA2AGUAYwBkADIAMAA0AGYAMQBlADMAMwA1ADcANgA4ADQANwA4AGEAXwBtAG8AbgBvAHMAYwByAGkAcAB0AHMAIgAsACIAbQBfAEEAcwBzAGUAdABMAG8AYQBkAE0AbwBkAGUAIgA6ADAALAAiAG0AXwBCAHUAbgBkAGwAZQBTAGkAegBlACIAOgAyADIAMQA4ACwAIgBtAF8AVQBzAGUAQwByAGMARgBvAHIAQwBhAGMAaABlAGQAQgB1AG4AZABsAGUAcwAiADoAdAByAHUAZQAsACIAbQBfAFUAcwBlAFUAVwBSAEYAbwByAEwAbwBjAGEAbABCAHUAbgBkAGwAZQBzACIAOgBmAGEAbABzAGUALAAiAG0AXwBDAGwAZQBhAHIATwB0AGgAZQByAEMAYQBjAGgAZQBkAFYAZQByAHMAaQBvAG4AcwBXAGgAZQBuAEwAbwBhAGQAZQBkACIAOgBmAGEAbABzAGUAfQAHTFVuaXR5LlJlc291cmNlTWFuYWdlciwgVmVyc2lvbj0wLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGxKVW5pdHlFbmdpbmUuUmVzb3VyY2VNYW5hZ2VtZW50LlJlc291cmNlUHJvdmlkZXJzLkFzc2V0QnVuZGxlUmVxdWVzdE9wdGlvbnPQAgAAewAiAG0AXwBIAGEAcwBoACIAOgAiAGMAMQA3ADgAOQAwADAANQAxADEAYwA3ADEANwAxAGEAMQBiADcAYgBkADMAMwBhADEAYgBkADkANQBiADAAYQAiACwAIgBtAF8AQwByAGMAIgA6ADEAMgA0ADgANQA4ADcANgA3ADEALAAiAG0AXwBUAGkAbQBlAG8AdQB0ACIAOgAwACwAIgBtAF8AQwBoAHUAbgBrAGUAZABUAHIAYQBuAHMAZgBlAHIAIgA6AGYAYQBsAHMAZQAsACIAbQBfAFIAZQBkAGkAcgBlAGMAdABMAGkAbQBpAHQAIgA6AC0AMQAsACIAbQBfAFIAZQB0AHIAeQBDAG8AdQBuAHQAIgA6ADAALAAiAG0AXwBCAHUAbgBkAGwAZQBOAGEAbQBlACIAOgAiADUAYgBmADgAYQA3ADYAZAA1ADAAZQAyADYAZQBjAGQAMgAwADQAZgAxAGUAMwAzADUANwA2ADgANAA3ADgAYQBfAHUAbgBpAHQAeQBiAHUAaQBsAHQAaQBuAGEAcwBzAGUAdABzACIALAAiAG0AXwBBAHMAcwBlAHQATABvAGEAZABNAG8AZABlACIAOgAwACwAIgBtAF8AQgB1AG4AZABsAGUAUwBpAHoAZQAiADoANgAwADkANQAsACIAbQBfAFUAcwBlAEMAcgBjAEYAbwByAEMAYQBjAGgAZQBkAEIAdQBuAGQAbABlAHMAIgA6AHQAcgB1AGUALAAiAG0AXwBVAHMAZQBVAFcAUgBGAG8AcgBMAG8AYwBhAGwAQgB1AG4AZABsAGUAcwAiADoAZgBhAGwAcwBlACwAIgBtAF8AQwBsAGUAYQByAE8AdABoAGUAcgBDAGEAYwBoAGUAZABWAGUAcgBzAGkAbwBuAHMAVwBoAGUAbgBMAG8AYQBkAGUAZAAiADoAZgBhAGwAcwBlAH0AB0xVbml0eS5SZXNvdXJjZU1hbmFnZXIsIFZlcnNpb249MC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsSlVuaXR5RW5naW5lLlJlc291cmNlTWFuYWdlbWVudC5SZXNvdXJjZVByb3ZpZGVycy5Bc3NldEJ1bmRsZVJlcXVlc3RPcHRpb25zsAIAAHsAIgBtAF8ASABhAHMAaAAiADoAIgBhAGYANAA3ADcAZABkADAAMgBiAGIAZgA1AGMANAAwAGYAOQAyADIAOAAxADQAMAAyADYAOQBlAGIANABmADQAIgAsACIAbQBfAEMAcgBjACIAOgAxADgANwA4ADUAOQAzADQAOQAzACwAIgBtAF8AVABpAG0AZQBvAHUAdAAiADoAMAAsACIAbQBfAEMAaAB1AG4AawBlAGQAVAByAGEAbgBzAGYAZQByACIAOgBmAGEAbABzAGUALAAiAG0AXwBSAGUAZABpAHIAZQBjAHQATABpAG0AaQB0ACIAOgAtADEALAAiAG0AXwBSAGUAdAByAHkAQwBvAHUAbgB0ACIAOgAwACwAIgBtAF8AQgB1AG4AZABsAGUATgBhAG0AZQAiADoAIgA5AGQAYgA5ADQAZQAwAGEAOAA5AGUAZQA5ADIAZQBkADYANAA4ADYAMwA1AGYAMwAwADUAMAA1AGUANQBjADUAIgAsACIAbQBfAEEAcwBzAGUAdABMAG8AYQBkAE0AbwBkAGUAIgA6ADAALAAiAG0AXwBCAHUAbgBkAGwAZQBTAGkAegBlACIAOgAxADMAMgA2ADYAOAA0ACwAIgBtAF8AVQBzAGUAQwByAGMARgBvAHIAQwBhAGMAaABlAGQAQgB1AG4AZABsAGUAcwAiADoAdAByAHUAZQAsACIAbQBfAFUAcwBlAFUAVwBSAEYAbwByAEwAbwBjAGEAbABCAHUAbgBkAGwAZQBzACIAOgBmAGEAbABzAGUALAAiAG0AXwBDAGwAZQBhAHIATwB0AGgAZQByAEMAYQBjAGgAZQBkAFYAZQByAHMAaQBvAG4AcwBXAGgAZQBuAEwAbwBhAGQAZQBkACIAOgBmAGEAbABzAGUAfQA=","m_resourceTypes":[{"m_AssemblyName":"UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.GameObject"},{"m_AssemblyName":"Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_ClassName":"UnityEngine.ResourceManagement.ResourceProviders.IAssetBundleResource"}],"m_InternalIdPrefixes":[]}
+{
+  "m_LocatorId": "AddressablesMainContentCatalog",
+  "m_BuildResultHash": "2470f780e82fb5b7fdc2c161bacf8261",
+  "m_InstanceProviderData": {
+    "m_Id": "UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider",
+    "m_ObjectType": {
+      "m_AssemblyName": "Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "m_ClassName": "UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"
+    },
+    "m_Data": ""
+  },
+  "m_SceneProviderData": {
+    "m_Id": "UnityEngine.ResourceManagement.ResourceProviders.SceneProvider",
+    "m_ObjectType": {
+      "m_AssemblyName": "Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "m_ClassName": "UnityEngine.ResourceManagement.ResourceProviders.SceneProvider"
+    },
+    "m_Data": ""
+  },
+  "m_ResourceProviderData": [
+    {
+      "m_Id": "UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider",
+      "m_ObjectType": {
+        "m_AssemblyName": "Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "m_ClassName": "UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider"
+      },
+      "m_Data": ""
+    },
+    {
+      "m_Id": "UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider",
+      "m_ObjectType": {
+        "m_AssemblyName": "Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "m_ClassName": "UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"
+      },
+      "m_Data": ""
+    }
+  ],
+  "m_ProviderIds": [
+    "UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider",
+    "UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider"
+  ],
+  "m_InternalIds": [
+    "Assets/Game Inputs.prefab",
+    "https://raw.githubusercontent.com/victorjoh2006-droid/UpdateInputs/main/ServerData/Android/5bf8a76d50e26ecd204f1e335768478a_monoscripts_3237911c227b290b94daaa4b03154d56.bundle",
+    "https://raw.githubusercontent.com/victorjoh2006-droid/UpdateInputs/main/ServerData/Android/5bf8a76d50e26ecd204f1e335768478a_unitybuiltinassets_c178900511c7171a1b7bd33a1bd95b0a.bundle",
+    "https://raw.githubusercontent.com/victorjoh2006-droid/UpdateInputs/main/ServerData/Android/remoteui_assets_all_af477dd02bbf5c40f9228140269eb4f4.bundle"
+  ],
+  "m_KeyDataString": "BgAAAAALAAAAR2FtZUlucHV0VUkAIAAAADIwYjM1MDdjZjcwZjQ3MDRkOGM1ZGE0YTk3YjJkZjM4AFQAAAA1YmY4YTc2ZDUwZTI2ZWNkMjA0ZjFlMzM1NzY4NDc4YV9tb25vc2NyaXB0c18zMjM3OTExYzIyN2IyOTBiOTRkYWFhNGIwMzE1NGQ1Ni5idW5kbGUAWwAAADViZjhhNzZkNTBlMjZlY2QyMDRmMWUzMzU3Njg0NzhhX3VuaXR5YnVpbHRpbmFzc2V0c19jMTc4OTAwNTExYzcxNzFhMWI3YmQzM2ExYmQ5NWIwYS5idW5kbGUAOwAAAHJlbW90ZXVpX2Fzc2V0c19hbGxfYWY0NzdkZDAyYmJmNWM0MGY5MjI4MTQwMjY5ZWI0ZjQuYnVuZGxlAAkAAAAtNTcwMzY5NTA=",
+  "m_BucketDataString": "BgAAAAQAAAABAAAAAAAAABQAAAABAAAAAAAAADkAAAABAAAAAQAAAJIAAAABAAAAAgAAAPIAAAABAAAAAwAAADIBAAADAAAAAwAAAAIAAAABAAAA",
+  "m_EntryDataString": "BAAAAAAAAAAAAAAABQAAAKPGbmb/////AAAAAAAAAAABAAAAAQAAAP////8RAAAAAAAAAAIAAAABAAAAAgAAAAEAAAD/////EQAAAF8DAAADAAAAAQAAAAMAAAABAAAA/////xEAAADMBgAABAAAAAEAAAA=",
+  "m_ExtraDataString": "...",
+  "m_resourceTypes": [
+    {
+      "m_AssemblyName": "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "m_ClassName": "UnityEngine.GameObject"
+    },
+    {
+      "m_AssemblyName": "Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "m_ClassName": "UnityEngine.ResourceManagement.ResourceProviders.IAssetBundleResource"
+    }
+  ],
+  "m_InternalIdPrefixes": []
+}
